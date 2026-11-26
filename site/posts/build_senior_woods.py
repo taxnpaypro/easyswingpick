@@ -69,23 +69,23 @@ B.table(["모델", "종합", "정확도", "거리", "관용성", "높은 로프�
  ["Callaway Quantum Max", "8.5", "8.1", "9.2", "7.8", "7W·9W·11W"]]) + \
 f"<p {SMALL}>※ 점수 출처: MyGolfSpy Best Fairway Woods of 2026. '높은 로프트' 칸은 ParWest 판매 페이지 기준이며, Exotics Max는 이번에 확인한 자료에 7·9번 우드 표기가 없었습니다.</p>" + \
 "<h2>4. 모델별 장단점과 미국 가격</h2>" + \
-card("Mizuno", "JPX One Fairway (7W 21° · 9W 24°)", "$299.99~$349.99", "MyGolfSpy 2026 페어웨이우드 종합 1위. Golf365는 7번 우드 실전 테스트에서 '2026 최고의 7번 우드 후보'로 다뤘습니다.",
+card("Mizuno", "JPX One Fairway (7W 19~23° · 9W 22~26°)", "가격: Mizuno 공식 페이지 미표기" + B.src("Mizuno 공식", "https://mizunogolf.com/us/golf-clubs/jpx-one-series/jpx-one-fairway/"), "MyGolfSpy 2026 페어웨이우드 종합 1위. Golf365는 7번 우드 실전 테스트에서 '2026 최고의 7번 우드 후보'로 다뤘습니다.",
      ["관용성 9.4·정확도 9.2로 매우 안정적", "NCG: '띄우기 아주 쉽고' 잔디 위에서 관용성이 좋음", "7번 우드는 ±2° 로프트 조절·업라이트 설정 가능(Golf365)"],
      ["MyGolfSpy: 거리는 '평균 수준'", "스핀이 많은 편이라 원래 스핀이 많은 분은 거리 손해"],
      "가장 곧고 일정한 우드를 원하는 분, 공이 잘 안 뜨는 분") + \
-card("TaylorMade", "Qi4D Max Fairway (7W 21° · 9W 24°)", "$379", "NCG 시니어 페어웨이우드 목록 첫 모델. 높은 탄도와 관용성이 강점입니다.",
+card("TaylorMade", "Qi4D Max Fairway (7W · 9W)", "$379.99" + B.src("TaylorMade 공식", "https://www.taylormadegolf.com/Qi4D-Max-Fairway/DW-TC455.html?lang=en_US"), "NCG 시니어 페어웨이우드 목록 첫 모델. 높은 탄도와 관용성이 강점입니다.",
      ["NCG: 띄우기 쉽고 탄도가 높으며 관용성이 높음", "7번·9번 우드 둘 다 선택 가능"],
      ["NCG: '가장 멀리 나가는 우드는 아님'", "가격대가 높은 편"],
      "거리보다 쉽게 띄우는 것이 우선인 분") + \
-card("Callaway", "Quantum Max / Max Fast (7W · 9W · 11W)", "$399.99~$429.99", "MyGolfSpy 테스트 거리 2위·볼 스피드 1위 헤드. ParWest 기준 7·9·11번 우드까지 고를 수 있습니다.",
+card("Callaway", "Quantum Max (7W 21° · 9W 24° · 11W 27°) / Max Fast", "Max $299.99 할인가(정가 $399.99)" + B.src("Callaway 공식", "https://www.callawaygolf.com/golf-clubs/woods/fwoods-2026-quantum-max.html") + " · Max Fast $429.99" + B.src("Callaway 공식", "https://www.callawaygolf.com/golf-clubs/woods/fwoods-2026-quantum-max-fast.html"), "MyGolfSpy 테스트 거리 2위·볼 스피드 1위 헤드. ParWest 기준 7·9·11번 우드까지 고를 수 있습니다.",
      ["테스트 평균 볼 스피드 1위", "11번 우드까지 있어 5번 아이언 자리도 대체 가능", "경량 'Max Fast' 버전 선택 가능"],
-     ["MyGolfSpy: 정확도·관용성은 하위권", "가장 비싼 편"],
+     ["MyGolfSpy: 정확도·관용성은 하위권", "경량 Max Fast는 할인 없이 비싼 편"],
      "거리 손실이 가장 아쉬운 분, 11번 우드까지 쓰려는 분") + \
-card("PING", "G440 MAX Fairway (15~24°)", "$349", "NCG 시니어 추천. 로프트가 24°(9번 우드급)까지 나오고 초경량 HL 옵션이 있습니다.",
-     ["NCG: 띄우기 쉽고 관용성이 매우 높음", "HL 버전은 ALTA Quick 35/45 초경량 샤프트", "G450 출시 예정으로 할인 가능성(블프 글 참고)"],
-     ["신제품 G450이 2027년 초 출시 예상", "새 모델이 나오면 재고 로프트·샤프트 선택이 줄 수 있음"],
+card("PING", "G440 MAX Fairway (15~24°)", "$298.98 할인가(정가 $369.99)" + B.src("PGA TOUR Superstore", "https://www.pgatoursuperstore.com/g440-max-fairway-wood/2000000047701.html"), "NCG 시니어 추천. 로프트가 24°(9번 우드급)까지 나오고 초경량 HL 옵션이 있습니다.",
+     ["NCG: 띄우기 쉽고 관용성이 매우 높음", "HL 버전은 ALTA Quick 35/45 초경량 샤프트", "후속 G450이 USGA 적합 목록에 올라 G440은 할인 중(블프 글 참고)"],
+     ["G450 가격·출시일은 아직 PING이 발표하지 않음", "새 모델이 나오면 재고 로프트·샤프트 선택이 줄 수 있음"],
      "가벼운 샤프트가 필요한 시니어, 할인 모델을 노리는 분") + \
-card("Wilson", "DYNAPWR MAX Fairway (15·18·21°)", "$279.99", "NCG 목록 중 가장 저렴한 축. 경량 샤프트(UST Helium NCT 4)를 선택할 수 있습니다.",
+card("Wilson", "DYNAPWR MAX Fairway (15·18·21°)", "$169.98 할인가(정가 $279.99)" + B.src("PGA TOUR Superstore", "https://www.pgatoursuperstore.com/golf/brand/wilson/wilson-dynapwr/"), "이 글의 모델 중 가장 저렴합니다. 경량 샤프트(UST Helium NCT 4)를 선택할 수 있습니다.",
      ["NCG: 관용성이 좋고 탄도가 높음", "가격 부담이 적음"],
      ["NCG: 볼 스피드는 다른 모델보다 느린 편", "9번 우드급(23° 이상) 로프트는 확인되지 않음"],
      "예산을 아끼면서 7번 우드(21°)를 처음 써 보려는 분") + \
@@ -95,15 +95,15 @@ B.check([
  "<b>5번 우드와 겹치지 않게:</b> 5번 우드는 보통 18~19°입니다. 7번 우드(21°)와 3° 정도 차이가 나야 거리가 겹치지 않습니다.",
  "<b>샤프트:</b> MyGolfSpy는 요즘 페어웨이우드 샤프트가 대부분 그래파이트라고 합니다. 드라이버와 같은 강도·비슷한 무게대로 맞추면 무난하고, 가벼운 HL·경량 옵션도 확인하세요.",
  "<b>슬라이스가 있다면:</b> Golf365에 따르면 로프트를 올리거나 업라이트로 설정하면 오른쪽 미스를 줄이는 데 도움이 됩니다.",
- "<b>새 제품 vs 지난 모델:</b> PING G450, Mizuno JPX One Max 등 2027년 신제품이 대기 중이라, 지금은 2026 모델 할인과 중고를 노리기 좋은 시기입니다."]) + \
+ "<b>새 제품 vs 지난 모델:</b> PING G450, Mizuno JPX One Max 등 후속 모델이 USGA 적합 목록에 올라왔습니다. 지금은 2026 모델 할인과 중고를 노리기 좋은 시기입니다."]) + \
 "<h3>한눈에 보는 추천</h3>" + B.table(["이런 분이라면", "추천"], [
  ["4번 아이언이 5번과 거리가 같다", "7번 우드 (약 21°)"],
  ["5번 아이언·24° 하이브리드도 어렵다", "9번 우드 (약 24°)"],
  ["가장 곧게 치고 싶다", "Mizuno JPX One"],
  ["쉽게 높이 띄우고 싶다", "TaylorMade Qi4D Max, PING G440 MAX"],
  ["거리 손실이 제일 아쉽다", "Callaway Quantum Max"],
- ["예산이 중요", "Wilson DYNAPWR MAX ($279.99)"]]) + \
-"<p>가격은 판매처와 시점에 따라 다릅니다. 예를 들어 Mizuno JPX One은 MyGolfSpy 표기 $349.99, NCG $350, ParWest $299.99로 차이가 있었습니다. 7·9번 우드는 한 개만 사도 되기 때문에, 중고로 상태 좋은 지난 모델을 찾으면 부담 없이 시도해 볼 수 있습니다.</p>" + \
+ ["예산이 중요", "Wilson DYNAPWR MAX"]]) + \
+"<p>가격은 판매처와 시점에 따라 다르고, 각 가격 옆 확인일 이후 바뀔 수 있습니다. 7·9번 우드는 한 개만 사도 되기 때문에, 중고로 상태 좋은 지난 모델을 찾으면 부담 없이 시도해 볼 수 있습니다.</p>" + \
 "<h3>이 글에서 다룬 모델 가격 보기</h3>" + B.picks([
  ("테스트 1위", "Mizuno JPX One Fairway", "7W·9W. 가장 곧고 관용성 높은 헤드."),
  ("쉽게 띄우기", "TaylorMade Qi4D Max Fairway", "높은 탄도, 7W·9W 선택."),
@@ -149,23 +149,23 @@ B.table(["Model", "Overall", "Accuracy", "Distance", "Forgiveness", "High lofts"
  ["Callaway Quantum Max", "8.5", "8.1", "9.2", "7.8", "7W, 9W, 11W"]]) + \
 f"<p {SMALL}>Scores: MyGolfSpy Best Fairway Woods of 2026. High-loft options are from ParWest's listings; we found no 7- or 9-wood listing for the Exotics Max in the sources we read.</p>" + \
 "<h2>4. Pros, cons and US prices by model</h2>" + \
-card("Mizuno", "JPX One Fairway (7W 21° · 9W 24°)", "$299.99–$349.99", "MyGolfSpy's 2026 best overall fairway wood. Golf365 tested the 7-wood on course as a contender for best 7-wood of 2026.",
+card("Mizuno", "JPX One Fairway (7W 19–23° · 9W 22–26°)", "Price not listed on Mizuno's page" + B.src("Mizuno", "https://mizunogolf.com/us/golf-clubs/jpx-one-series/jpx-one-fairway/", ko=False), "MyGolfSpy's 2026 best overall fairway wood. Golf365 tested the 7-wood on course as a contender for best 7-wood of 2026.",
      ["Very consistent: 9.4 forgiveness, 9.2 accuracy", "NCG: extremely easy to launch and forgiving off the turf", "7-wood has 2° of loft adjustability and an upright setting (Golf365)"],
      ["MyGolfSpy: distance is merely average", "Spins a lot, which costs distance for high-spin players"],
      "Golfers who want the straightest, most consistent wood, or struggle to get the ball up", ko=False) + \
-card("TaylorMade", "Qi4D Max Fairway (7W 21° · 9W 24°)", "$379", "First pick on NCG's senior fairway wood list, built for high launch and forgiveness.",
+card("TaylorMade", "Qi4D Max Fairway (7W · 9W)", "$379.99" + B.src("TaylorMade", "https://www.taylormadegolf.com/Qi4D-Max-Fairway/DW-TC455.html?lang=en_US", ko=False), "First pick on NCG's senior fairway wood list, built for high launch and forgiveness.",
      ["NCG: easy to launch, high flight, very forgiving", "Offered as both a 7-wood and a 9-wood"],
      ["NCG: definitely not the longest fairway wood", "On the pricier side"],
      "Golfers who care more about easy launch than raw distance", ko=False) + \
-card("Callaway", "Quantum Max / Max Fast (7W · 9W · 11W)", "$399.99–$429.99", "The head with the #2 distance and #1 ball speed in MyGolfSpy's test, offered up to an 11-wood (ParWest).",
+card("Callaway", "Quantum Max (7W 21° · 9W 24° · 11W 27°) / Max Fast", "Max $299.99 sale (reg. $399.99)" + B.src("Callaway", "https://www.callawaygolf.com/golf-clubs/woods/fwoods-2026-quantum-max.html", ko=False) + " · Max Fast $429.99" + B.src("Callaway", "https://www.callawaygolf.com/golf-clubs/woods/fwoods-2026-quantum-max-fast.html", ko=False), "The head with the #2 distance and #1 ball speed in MyGolfSpy's test, offered up to an 11-wood (ParWest).",
      ["Fastest average ball speed in the test", "11-wood option can cover the 5-iron slot", "Lighter Max Fast version available"],
-     ["MyGolfSpy: near the bottom for accuracy and forgiveness", "Among the most expensive"],
+     ["MyGolfSpy: near the bottom for accuracy and forgiveness", "The light Max Fast isn't discounted and costs more"],
      "Golfers who miss distance most, or want an 11-wood", ko=False) + \
-card("PING", "G440 MAX Fairway (15–24°)", "$349", "An NCG senior pick with lofts up to 24° (9-wood territory) and an ultralight HL option.",
-     ["NCG: easy to launch and very forgiving", "HL build uses ultralight ALTA Quick 35/45 shafts", "G450 is coming, so watch for G440 discounts (see our Black Friday post)"],
-     ["The new G450 is expected in early 2027", "Loft and shaft choices may thin out once stock clears"],
+card("PING", "G440 MAX Fairway (15–24°)", "$298.98 sale (reg. $369.99)" + B.src("PGA TOUR Superstore", "https://www.pgatoursuperstore.com/g440-max-fairway-wood/2000000047701.html", ko=False), "An NCG senior pick with lofts up to 24° (9-wood territory) and an ultralight HL option.",
+     ["NCG: easy to launch and very forgiving", "HL build uses ultralight ALTA Quick 35/45 shafts", "Its successor G450 is on the USGA list, and G440 is discounted (see our Black Friday post)"],
+     ["PING hasn't announced G450 pricing or timing yet", "Loft and shaft choices may thin out once stock clears"],
      "Seniors who need a light shaft, or deal hunters", ko=False) + \
-card("Wilson", "DYNAPWR MAX Fairway (15, 18, 21°)", "$279.99", "One of the most affordable on NCG's list, with a lightweight UST Helium NCT 4 shaft option.",
+card("Wilson", "DYNAPWR MAX Fairway (15, 18, 21°)", "$169.98 sale (reg. $279.99)" + B.src("PGA TOUR Superstore", "https://www.pgatoursuperstore.com/golf/brand/wilson/wilson-dynapwr/", ko=False), "The least expensive model in this guide, with a lightweight UST Helium NCT 4 shaft option.",
      ["NCG: forgiving with a high flight", "Easy on the budget"],
      ["NCG: not as quick as other models", "No 23°+ (9-wood) loft found in our sources"],
      "Budget buyers trying a 21° 7-wood for the first time", ko=False) + \
@@ -175,15 +175,15 @@ B.check([
  "<b>Don't overlap your 5-wood:</b> a 5-wood is usually 18–19°. Leave about 3° to a 21° 7-wood so the distances don't overlap.",
  "<b>Shaft:</b> MyGolfSpy notes nearly all fairway wood shafts are graphite now. Matching your driver's flex and a similar weight is a safe start; check HL or lightweight options too.",
  "<b>Fighting a slice?</b> Golf365 says adding loft or an upright setting can help reduce the right miss.",
- "<b>New vs last year:</b> with PING G450 and Mizuno JPX One Max on the way for 2027, now is a good time to look for 2026 discounts and used clubs."]) + \
+ "<b>New vs last year:</b> successors such as PING G450 and Mizuno JPX One Max have appeared on the USGA conforming list, so now is a good time to look for 2026 discounts and used clubs."]) + \
 "<h3>Quick picks</h3>" + B.table(["If you...", "Try"], [
  ["hit your 4-iron as far as your 5-iron", "7-wood (about 21°)"],
  ["struggle with the 5-iron and a 24° hybrid", "9-wood (about 24°)"],
  ["want the straightest wood", "Mizuno JPX One"],
  ["want easy, high launch", "TaylorMade Qi4D Max, PING G440 MAX"],
  ["miss distance most", "Callaway Quantum Max"],
- ["are on a budget", "Wilson DYNAPWR MAX ($279.99)"]]) + \
-"<p>Prices vary by store and date. For example, the Mizuno JPX One was listed at $349.99 by MyGolfSpy, $350 by NCG and $299.99 by ParWest. Because you only need one, a lightly used previous model is a low-risk way to try a 7- or 9-wood.</p>" + \
+ ["are on a budget", "Wilson DYNAPWR MAX"]]) + \
+"<p>Prices vary by store and may have changed since the check date shown next to each price. Because you only need one, a lightly used previous model is a low-risk way to try a 7- or 9-wood.</p>" + \
 "<h3>Check prices on models in this guide</h3>" + B.picks([
  ("Test winner", "Mizuno JPX One Fairway", "7W and 9W. Straightest, most forgiving head."),
  ("Easy launch", "TaylorMade Qi4D Max Fairway", "High flight, 7W or 9W."),
@@ -191,7 +191,8 @@ B.check([
  ("Light & on sale", "PING G440 MAX Fairway", "Up to 24°, ultralight HL option.")], ko=False) + \
 "<div class='note'><b>How far should the woods go down your bag?</b> Enter your 7-iron distance in our iron calculator for head type and shaft picks. Can't launch your 3- or 5-wood? Read <a href='/blog/senior-fairway-woods-2026'>fairway woods for seniors</a>. Weighing hybrids instead? See our <a href='/blog/senior-hybrids-2026'>senior hybrid comparison</a>.</div>"
 
-P = dict(file="blog-senior-7-wood-9-wood.html", bg="woods", calc="iron",
+P = dict(file="blog-senior-7-wood-9-wood.html", bg="woods", calc="iron", en_first=True,
+ desc_en="What a 7-wood (about 21°) and 9-wood (about 24°) replace, wood vs hybrid, and Mizuno JPX One, TaylorMade Qi4D Max, Callaway Quantum Max and PING G440 MAX pros, cons and sourced US prices.",
  cat_ko="시니어 · 페어웨이우드", cat_en="Seniors & fairway woods",
  title_ko="시니어 7번·9번 우드 가이드: 롱아이언·하이브리드가 어렵다면 (2026)",
  title_en="7-wood and 9-wood for seniors: when long irons and hybrids won't launch",
@@ -208,6 +209,13 @@ P = dict(file="blog-senior-7-wood-9-wood.html", bg="woods", calc="iron",
   ("Golf365 — The best 7-wood of 2026? Mizuno JPX One 7-Wood tested on course","https://www.golf365.com/news/the-best-7-wood-of-2026-mizuno-jpx-one-7-wood-tested-on-course"),
   ("ParWest Golf — 7-Wood, 9-Wood And 3HL guide","https://www.parwestgolf.com/blogs/content/7-wood-9-wood-3hl-guide"),
   ("Golf.com — Ping 'Tour Launches' new driver, metalwoods with success","https://golf.com/gear/ping-tour-launches-new-driver-woods-with-success-tour-report/"),
-  ("MyGolfSpy — New GTS Hybrids, Mizuno Max and Srixon Blade: What The USGA List Just Revealed","https://mygolfspy.com/news-opinion/new-gts-hybrids-mizuno-max-and-srixon-blade-what-the-usga-list-just-revealed/")])
+  ("MyGolfSpy — New GTS Hybrids, Mizuno Max and Srixon Blade: What The USGA List Just Revealed","https://mygolfspy.com/news-opinion/new-gts-hybrids-mizuno-max-and-srixon-blade-what-the-usga-list-just-revealed/"),
+  ("MyGolfSpy — PING G450 drivers hit the USGA list (pricing and availability not announced)","https://mygolfspy.com/news-opinion/ping-g450-drivers-hit-the-usga-list-and-one-of-them-is-a-mini/"),
+  ("TaylorMade — Qi4D Max Fairway (price checked 2026-11-26)","https://www.taylormadegolf.com/Qi4D-Max-Fairway/DW-TC455.html?lang=en_US"),
+  ("Callaway — Quantum Max Fairway Woods (price and lofts checked 2026-11-26)","https://www.callawaygolf.com/golf-clubs/woods/fwoods-2026-quantum-max.html"),
+  ("Callaway — Quantum Max Fast Fairway Woods (price checked 2026-11-26)","https://www.callawaygolf.com/golf-clubs/woods/fwoods-2026-quantum-max-fast.html"),
+  ("PGA TOUR Superstore — PING G440 Max Fairway Wood (price checked 2026-11-26)","https://www.pgatoursuperstore.com/g440-max-fairway-wood/2000000047701.html"),
+  ("PGA TOUR Superstore — Wilson DYNAPWR (price checked 2026-11-26)","https://www.pgatoursuperstore.com/golf/brand/wilson/wilson-dynapwr/"),
+  ("Mizuno — JPX ONE Fairway specs (checked 2026-11-26)","https://mizunogolf.com/us/golf-clubs/jpx-one-series/jpx-one-fairway/")])
 open(ROOT + '/site/' + P["file"], 'w').write(B.page(P))
 print("ok")
