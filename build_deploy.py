@@ -445,8 +445,12 @@ for d, _, fs in os.walk(OUT):
         if not f.endswith(".html"): continue
         p = os.path.join(d, f); s = open(p).read()
         if 'id="langT"' not in s or "esp_lang" in s: continue
-        s = s.replace("<head>", "<head>" + LANG_HEAD, 1)
-        i = s.rfind("</body>"); s = s[:i] + LANG_END + s[i:]
+        if 'data-default-lang="en"' in s:   # owner rule 2026-11-24: these posts open in English unless the visitor chose Korean
+            s = s.replace("<head>", "<head>" + LANG_HEAD.replace('(/^ko/i.test(navigator.language||"")?"ko":"en")', '"en"'), 1)
+            i = s.rfind("</body>"); s = s[:i] + LANG_END.replace('(/^ko/i.test(navigator.language||"")?"ko":"en")', '"en"') + s[i:]
+        else:
+            s = s.replace("<head>", "<head>" + LANG_HEAD, 1)
+            i = s.rfind("</body>"); s = s[:i] + LANG_END + s[i:]
         open(p, "w").write(s)
 
 # ---------- PNG icons ----------
@@ -522,8 +526,9 @@ for d, _, fs in os.walk(OUT):
         tags = (f'<meta property="og:type" content="website"><meta property="og:site_name" content="EasySwingPick">'
                 f'<meta property="og:title" content="{_html.escape(t, quote=True)}"><meta property="og:description" content="{desc}">'
                 f'<meta property="og:url" content="{DOMAIN}{rel}"><meta property="og:image" content="{DOMAIN}/assets/og.png">'
-                f'<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">'
-                f'<meta property="og:locale" content="ko_KR"><meta property="og:locale:alternate" content="en_US">'
+                f'<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">' +
+                (f'<meta property="og:locale" content="en_US"><meta property="og:locale:alternate" content="ko_KR">' if 'data-default-lang="en"' in s else
+                 f'<meta property="og:locale" content="ko_KR"><meta property="og:locale:alternate" content="en_US">') +
                 f'<meta name="twitter:card" content="summary_large_image">')
         if not dm: tags = f'<meta name="description" content="{DEF}">' + tags
         open(p, "w").write(s.replace("</head>", tags + "\n</head>", 1))

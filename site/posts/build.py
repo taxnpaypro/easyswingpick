@@ -17,38 +17,34 @@ def buy(ko=True):
     return f'<a class="buy" href="#" onclick="return false">{"구매처 보기 (준비 중)" if ko else "Where to buy (coming soon)"}</a>'
 
 def page(p):
+    # p["en_first"] (owner rule 2026-11-24): English is the default language — html lang/og:locale en, English body first
+    ef = p.get("en_first")
     srcs = "".join(f'<li><a href="{u}" target="_blank" rel="noopener">{html.escape(t)}</a></li>' for t,u in p["sources"])
     return f'''<!DOCTYPE html>
-<html lang="ko">
+<html lang="{'en' if ef else 'ko'}"{' data-default-lang="en"' if ef else ''}>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{p["title_ko"]} | EasySwingPick</title>
-<meta name="description" content="{html.escape(p["desc_ko"])}">
+<title>{p["title_en"] if ef else p["title_ko"]} | EasySwingPick</title>
+<meta name="description" content="{html.escape(p.get("desc_en") if ef and p.get("desc_en") else p["desc_ko"])}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet">
-{CSS.replace('</style>', '.hero{background:'+HERO_BG[p["bg"]]+'}</style>')}
+{CSS.replace('</style>', '.hero{background:'+HERO_BG[p["bg"]]+'}.pxs{font-size:.72rem;font-weight:500;color:var(--muted);white-space:normal}</style>')}
 </head>
 <body>
 <header><div class="hd">
  <a class="logo" href="index.html"><svg width="30" height="30" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="16" fill="#fff" opacity=".12"/><circle cx="17" cy="13" r="6" fill="#fff"/><path d="M17 19v9" stroke="#c89b3c" stroke-width="2.2" stroke-linecap="round"/></svg>EasySwingPick</a>
- <div class="lang" id="langT"><button data-lang="ko" class="on">한국어</button><button data-lang="en">EN</button></div>
+ {'<div class="lang" id="langT"><button data-lang="en" class="on">EN</button><button data-lang="ko">한국어</button></div>' if ef else '<div class="lang" id="langT"><button data-lang="ko" class="on">한국어</button><button data-lang="en">EN</button></div>'}
 </div></header>
 <section class="hero"><div class="wrap">
- <div class="crumb"><a href="index.html">홈</a> › <span data-l="ko">{p["cat_ko"]}</span><span data-l="en">{p["cat_en"]}</span></div>
+ <div class="crumb"><a href="index.html"><span data-l="ko">홈</span><span data-l="en">Home</span></a> › <span data-l="ko">{p["cat_ko"]}</span><span data-l="en">{p["cat_en"]}</span></div>
  <span class="cat"><span data-l="ko">{p["cat_ko"]}</span><span data-l="en">{p["cat_en"].upper()}</span></span>
- <div data-l="ko"><h1>{p["title_ko"]}</h1><p class="sub">{p["sub_ko"]}</p></div>
- <div data-l="en"><h1>{p["title_en"]}</h1><p class="sub">{p["sub_en"]}</p></div>
+ {_hero(p, ef)}
  <div class="meta">EasySwingPick · <span data-l="ko">2026년 11월</span><span data-l="en">November 2026</span></div>
 </div></section>
 <div class="wrap">
  <div class="disc"><span data-l="ko">이 글의 일부 링크는 제휴(어필리에이트) 링크로, 링크를 통해 구매하시면 수수료를 받을 수 있습니다. 추천 내용은 제휴 여부와 관계없이 작성했습니다.</span><span data-l="en">Some links in this post are affiliate links. We may earn a commission if you buy through them. Our picks are independent.</span></div>
-<article data-l="ko">{p["body_ko"]}
- <div class="cta"><div><h3>{p["cta_ko"][0]}</h3><p>{p["cta_ko"][1]}</p></div><a href="{CALC[p["calc"]]}" target="_blank" rel="noopener">{p["cta_ko"][2]} →</a></div>
-</article>
-<article data-l="en">{p["body_en"]}
- <div class="cta"><div><h3>{p["cta_en"][0]}</h3><p>{p["cta_en"][1]}</p></div><a href="{CALC[p["calc"]]}" target="_blank" rel="noopener">{p["cta_en"][2]} →</a></div>
-</article>
+{_arts(p, ef)}
  <div class="src"><b data-l="ko">출처</b><b data-l="en">Sources</b><ol>{srcs}</ol></div>
 </div>
 <footer><span data-l="ko">© 2026 EasySwingPick · 상표는 각 소유자에게 있습니다. 가격은 작성 시점 공개 정보 기준이며 바뀔 수 있습니다.</span><span data-l="en">© 2026 EasySwingPick · Trademarks belong to their owners. Prices reflect public listings at the time of writing and may change.</span></footer>
@@ -58,6 +54,19 @@ document.getElementById("langT").onclick=e=>{{const b=e.target.closest("button")
 </script>
 </body>
 </html>'''
+
+def _hero(p, ef):
+    k = f'<div data-l="ko"><h1>{p["title_ko"]}</h1><p class="sub">{p["sub_ko"]}</p></div>'
+    e = f'<div data-l="en"><h1>{p["title_en"]}</h1><p class="sub">{p["sub_en"]}</p></div>'
+    return e + "\n " + k if ef else k + "\n " + e
+
+def _arts(p, ef):
+    a = {l: f'<article data-l="{l}">{p["body_"+l]}\n <div class="cta"><div><h3>{p["cta_"+l][0]}</h3><p>{p["cta_"+l][1]}</p></div><a href="{CALC[p["calc"]]}" target="_blank" rel="noopener">{p["cta_"+l][2]} →</a></div>\n</article>' for l in ("ko", "en")}
+    return a["en"] + "\n" + a["ko"] if ef else a["ko"] + "\n" + a["en"]
+
+def src(label, url, ko=True, date="2026-11-26"):
+    """inline price / release-timing source (owner rule 2026-11-24): retailer or maker page actually opened + check date"""
+    return f' <a class="pxs" href="{url}" target="_blank" rel="noopener">[{label} · {"확인일" if ko else "checked"} {date}]</a>'
 
 def tldr(title, items):
     return f'<div class="tldr"><b>{title}</b><ul>' + "".join(f"<li>{i}</li>" for i in items) + "</ul></div>"
