@@ -40,7 +40,7 @@ def page(p):
  <div class="crumb"><a href="index.html"><span data-l="ko">홈</span><span data-l="en">Home</span></a> › <span data-l="ko">{p["cat_ko"]}</span><span data-l="en">{p["cat_en"]}</span></div>
  <span class="cat"><span data-l="ko">{p["cat_ko"]}</span><span data-l="en">{p["cat_en"].upper()}</span></span>
  {_hero(p, ef)}
- <div class="meta">EasySwingPick · <span data-l="ko">2026년 11월</span><span data-l="en">November 2026</span></div>
+ <div class="meta">EasySwingPick · <span data-l="ko">{p.get("mko","2026년 11월")}</span><span data-l="en">{p.get("men","November 2026")}</span></div>
 </div></section>
 <div class="wrap">
  <div class="disc"><span data-l="ko">이 글의 일부 링크는 제휴(어필리에이트) 링크로, 링크를 통해 구매하시면 수수료를 받을 수 있습니다. 추천 내용은 제휴 여부와 관계없이 작성했습니다.</span><span data-l="en">Some links in this post are affiliate links. We may earn a commission if you buy through them. Our picks are independent.</span></div>

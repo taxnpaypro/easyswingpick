@@ -69,8 +69,8 @@ for name, path in [("driver", "/driver/"), ("iron", "/iron/"), ("wedge", "/wedge
 for slug in SLUGS:
     src = f"{H}/site/blog-{slug}.html"
     s = fix(open(src).read(), f"/blog/{slug}")
-    s = s.replace('<div class="meta">EasySwingPick · <span data-l="ko">2026년 11월</span><span data-l="en">November 2026</span></div>',
-        '<div class="meta"><span data-l="ko">글 EasySwingPick 편집부 · 최종 업데이트 2026년 11월</span><span data-l="en">By EasySwingPick Editors · Updated November 2026</span></div>')
+    s = re.sub(r'<div class="meta">EasySwingPick · <span data-l="ko">([^<]+)</span><span data-l="en">([^<]+)</span></div>',
+        r'<div class="meta"><span data-l="ko">글 EasySwingPick 편집부 · 최종 업데이트 \1</span><span data-l="en">By EasySwingPick Editors · Updated \2</span></div>', s)
     AB = ('<div class="abox" style="display:flex;gap:14px;align-items:center;border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin:28px 0 8px">'
           '<img src="/assets/logo.svg" width="48" height="48" alt="" style="border-radius:12px;flex:none">'
           '<div style="font-size:.9rem"><b data-l="ko">EasySwingPick 편집부</b><b data-l="en">EasySwingPick Editors</b><br>'
