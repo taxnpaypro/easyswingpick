@@ -226,7 +226,12 @@ open(f"{OUT}/blog/index.html", "w").write(b)
 # Homepage "latest guides": same idea, newest 6 in English (the default language); the script redraws in the visitor's language
 _home = open(f"{OUT}/index.html").read()
 _HCAT = {"deal": "Deals", "jp": "Japanese", "senior": "Seniors", "buy": "Buying", "putter": "Putters", "gear": "Gear", "setup": "Setup"}
-_hc = "".join(f'<a class="post" href="{p["u"]}"><div class="th" style="background:linear-gradient(140deg,{p["c"]},#0a1c29)"><span>{_HCAT.get(p["cat"], p["cat"])}</span></div>'
+def _pimg(p):
+    u = p["u"]
+    for w, f in (("putter","c-putter"),("wedge","c-wedge"),("fairway","hero"),("wood","g-senior"),("gift","g-buy"),("hybrid","c-iron"),("iron","c-iron"),("driver","c-driver")):
+        if w in u: return f"/assets/img/{f}.webp"
+    return "/assets/img/" + {"jp":"g-jp","senior":"g-senior","buy":"g-buy","putter":"g-putter","gear":"c-driver","setup":"c-iron","deal":"g-buy"}.get(p["cat"], "hero") + ".webp"
+_hc = "".join(f'<a class="post" href="{p["u"]}"><div class="th" style="background:linear-gradient(180deg,rgba(10,28,41,.05),rgba(10,28,41,.55)),url({_pimg(p)}) center/cover,{p["c"]}"><span>{_HCAT.get(p["cat"], p["cat"])}</span></div>'
               f'<div class="bd"><h4>{_e(p["en"])}</h4><p>{_e(p["den"])}</p><div class="meta"><span>EasySwingPick</span><span class="soon">Read →</span></div></div></a>' for p in P[:6])
 assert _home.count('<div class="posts" id="postGrid"></div>') == 1
 open(f"{OUT}/index.html", "w").write(_home.replace('<div class="posts" id="postGrid"></div>', '<div class="posts" id="postGrid">' + _hc + '</div>'))
