@@ -107,6 +107,9 @@ def iro(n,kv,why,picks,m,t):
         if kv.get("라이각")!=e:issues["iron"].append((n,f"lie {kv.get('라이각')} vs {e}"))
     ms=m.get("miss")
     if ms=="slice" and "슬라이스" not in w:issues["iron"].append((n,"slice msg"))
+    if ms=="slice" and "오프셋이 있는 관용성 헤드가" in w and "게임 임프루브먼트" not in picks[0]["brand"]:issues["iron"].append((n,"slice offset msg but top pick is "+picks[0]["brand"]))
+    if "고탄도 설계 헤드를 우선" in w or "공을 쉽게 띄우는 헤드를 우선" in w:
+        if not any("고탄도" in p["text"] for p in picks):issues["iron"].append((n,"high-launch msg but no high-launch pick"))
     if ms=="fat" and not any("넓은 솔" in p["text"] for p in picks) and "솔이 넓은 모델도" not in w:issues["iron"].append((n,"fat but no wide sole pick"))
     if m.get("cshaft")=="graphite" and mat=="경량 스틸" and "스틸로 바꾸면" in w:issues["iron"].append((n,"graphite->light steel advice"))
     if m.get("cshaft")=="steel" and mat=="그라파이트" and "그라파이트로 바꾸면" not in w:issues["iron"].append((n,"steel->graphite note missing"))
