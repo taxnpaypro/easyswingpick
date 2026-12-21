@@ -243,6 +243,8 @@ const T={
    catEasier:c=>`다만 지금 스윙 속도에서는 공을 띄우고 거리를 내기 쉬운 ${c} 쪽이 더 잘 맞아 한 단계 조정했습니다.`,
    catHarder:c=>`다만 스윙 속도가 빨라 ${c} 아이언이 탄도와 방향 조절에 더 유리해 조정했습니다.`,
    fatNone:"뒤땅이 잦으시면 솔이 넓은 모델도 시타해 보세요. 이 속도대 추천 모델은 솔이 보통 폭입니다.",
+   sliceNone:"슬라이스가 크시면 오프셋이 있는 게임 임프루브먼트 아이언도 시타해 보세요. 1순위 추천은 핸디캡과 스윙 속도를 우선해 고른 모델입니다.",
+   highNone:"공이 낮게 가거나 탑핑이 잦으시면 고탄도 설계 모델도 시타해 보세요. 이번 추천은 핸디캡과 스윙 속도를 우선해 골랐습니다.",
    gr:"스윙 속도가 느린 편이라 가벼운 그라파이트 샤프트가 거리와 탄도에 유리합니다.",
    grAge:"60세 이상이셔서 손목·팔꿈치 부담이 적은 그라파이트 샤프트를 추천합니다.",
    ls:"중간 속도라 휘두르기 편한 경량 스틸 샤프트가 잘 맞습니다.",
@@ -293,6 +295,8 @@ const T={
    catEasier:c=>`At your swing speed, ${c} heads launch and carry more easily, so we moved one step.`,
    catHarder:c=>`Your speed is high, so ${c} irons give better flight and control; we adjusted.`,
    fatNone:"If you hit it fat often, also try wide-sole models; the picks for this speed have normal soles.",
+   sliceNone:"If your slice is big, also try game-improvement irons with offset; the top pick puts your handicap and swing speed first.",
+   highNone:"If you hit it low or thin often, also try high-launch models; these picks put your handicap and swing speed first.",
    gr:"Your speed is on the slower side, so a light graphite shaft helps distance and launch.",
    grAge:"Because you are 60+, we suggest graphite, which is easier on wrists and elbows.",
    ls:"At a moderate speed, a light steel shaft is easy to swing.",
@@ -482,6 +486,9 @@ function run(silent){
     return{m,sc};
   }).sort((a,b)=>b.sc-a.sc),o=>Math.abs(CATS.indexOf(o.m.c)-ci)<=1&&Math.max(o.m.min-s,s-o.m.max)<=12&&!(senior&&s<70&&o.m.c==="bl"));
   if(miss==="fat"&&!scored.some(o=>o.m.wide)){const k=why.indexOf(R.fat);if(k>=0)why[k]=R.fatNone;}
+  // only claim a head-type benefit the picks really have
+  if(miss==="slice"&&CATS.indexOf(scored[0].m.c)>1){const k=why.indexOf(R.slice);if(k>=0)why[k]=R.sliceNone;}
+  if((miss==="thin"||miss==="low")&&!scored.some(o=>o.m.high)){const k=why.indexOf(R[miss]);if(k>=0)why[k]=R.highNone;}
   const top=scored[0].sc,pct=sc=>Math.max(55,Math.min(97,Math.round(93-(top-sc)*.8)));
   const picks=scored.map(({m,sc},i)=>{
     const r=[],inR=s>=m.min&&s<=m.max;
