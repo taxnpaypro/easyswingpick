@@ -108,6 +108,8 @@ def iro(n,kv,why,picks,m,t):
     ms=m.get("miss")
     if ms=="slice" and "슬라이스" not in w:issues["iron"].append((n,"slice msg"))
     if ms=="fat" and not any("넓은 솔" in p["text"] for p in picks) and "솔이 넓은 모델도" not in w:issues["iron"].append((n,"fat but no wide sole pick"))
+    # explanation must not claim a high-launch preference when no shown pick is high-launch (fresh seed 1104700883, RI19)
+    if ms in("thin","low") and ("고탄도 설계 헤드를 우선" in w or "쉽게 띄우는 헤드를 우선" in w) and not any("고탄도" in p["text"] for p in picks):issues["iron"].append((n,"high-launch msg but no high-launch pick"))
     if m.get("cshaft")=="graphite" and mat=="경량 스틸" and "스틸로 바꾸면" in w:issues["iron"].append((n,"graphite->light steel advice"))
     if m.get("cshaft")=="steel" and mat=="그라파이트" and "그라파이트로 바꾸면" not in w:issues["iron"].append((n,"steel->graphite note missing"))
     if m.get("cshaft")=="graphite" and mat=="스틸" and "스틸" not in w.split("이 속도")[-1]:issues["iron"].append((n,"graphite->steel note missing"))
