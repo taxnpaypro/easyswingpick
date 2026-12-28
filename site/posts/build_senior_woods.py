@@ -83,7 +83,7 @@ card("Callaway", "Quantum Max (7W 21° · 9W 24° · 11W 27°) / Max Fast", "Max
      "거리 손실이 가장 아쉬운 분, 11번 우드까지 쓰려는 분") + \
 card("PING", "G440 MAX Fairway (15~24°)", "$298.98 할인가(정가 $369.99)" + B.src("PGA TOUR Superstore", "https://www.pgatoursuperstore.com/g440-max-fairway-wood/2000000047701.html"), "NCG 시니어 추천. 로프트가 24°(9번 우드급)까지 나오고 초경량 HL 옵션이 있습니다.",
      ["NCG: 띄우기 쉽고 관용성이 매우 높음", "HL 버전은 ALTA Quick 35/45 초경량 샤프트", "후속 G450이 USGA 적합 목록에 올라 G440은 할인 중(블프 글 참고)"],
-     ["G450 가격·출시일은 아직 PING이 발표하지 않음", "새 모델이 나오면 재고 로프트·샤프트 선택이 줄 수 있음"],
+     ["G450 가격·출시일은 아직 PING이 발표하지 않음 (판매점 집계 기준 1월설은 미확인)" + B.src("Pin High 2027 출시 일정표", "https://www.pinhighsupply.com/pages/2027-release-tracker", date="2026-12-28"), "새 모델이 나오면 재고 로프트·샤프트 선택이 줄 수 있음"],
      "가벼운 샤프트가 필요한 시니어, 할인 모델을 노리는 분") + \
 card("Wilson", "DYNAPWR MAX Fairway (15·18·21°)", "$169.98 할인가(정가 $279.99)" + B.src("PGA TOUR Superstore", "https://www.pgatoursuperstore.com/golf/brand/wilson/wilson-dynapwr/"), "이 글의 모델 중 가장 저렴합니다. 경량 샤프트(UST Helium NCT 4)를 선택할 수 있습니다.",
      ["NCG: 관용성이 좋고 탄도가 높음", "가격 부담이 적음"],
@@ -163,7 +163,7 @@ card("Callaway", "Quantum Max (7W 21° · 9W 24° · 11W 27°) / Max Fast", "Max
      "Golfers who miss distance most, or want an 11-wood", ko=False) + \
 card("PING", "G440 MAX Fairway (15–24°)", "$298.98 sale (reg. $369.99)" + B.src("PGA TOUR Superstore", "https://www.pgatoursuperstore.com/g440-max-fairway-wood/2000000047701.html", ko=False), "An NCG senior pick with lofts up to 24° (9-wood territory) and an ultralight HL option.",
      ["NCG: easy to launch and very forgiving", "HL build uses ultralight ALTA Quick 35/45 shafts", "Its successor G450 is on the USGA list, and G440 is discounted (see our Black Friday post)"],
-     ["PING hasn't announced G450 pricing or timing yet", "Loft and shaft choices may thin out once stock clears"],
+     ["PING hasn't announced G450 pricing or timing yet (a reported January date is unconfirmed)" + B.src("Pin High 2027 release tracker", "https://www.pinhighsupply.com/pages/2027-release-tracker", ko=False, date="2026-12-28"), "Loft and shaft choices may thin out once stock clears"],
      "Seniors who need a light shaft, or deal hunters", ko=False) + \
 card("Wilson", "DYNAPWR MAX Fairway (15, 18, 21°)", "$169.98 sale (reg. $279.99)" + B.src("PGA TOUR Superstore", "https://www.pgatoursuperstore.com/golf/brand/wilson/wilson-dynapwr/", ko=False), "The least expensive model in this guide, with a lightweight UST Helium NCT 4 shaft option.",
      ["NCG: forgiving with a high flight", "Easy on the budget"],
@@ -211,6 +211,7 @@ P = dict(file="blog-senior-7-wood-9-wood.html", bg="woods", calc="iron", en_firs
   ("Golf.com — Ping 'Tour Launches' new driver, metalwoods with success","https://golf.com/gear/ping-tour-launches-new-driver-woods-with-success-tour-report/"),
   ("MyGolfSpy — New GTS Hybrids, Mizuno Max and Srixon Blade: What The USGA List Just Revealed","https://mygolfspy.com/news-opinion/new-gts-hybrids-mizuno-max-and-srixon-blade-what-the-usga-list-just-revealed/"),
   ("MyGolfSpy — PING G450 drivers hit the USGA list (pricing and availability not announced)","https://mygolfspy.com/news-opinion/ping-g450-drivers-hit-the-usga-list-and-one-of-them-is-a-mini/"),
+  ("Pin High Supply — 2027 release tracker (G450 price/date TBA, checked 2026-12-28)","https://www.pinhighsupply.com/pages/2027-release-tracker"),
   ("TaylorMade — Qi4D Max Fairway (price checked 2026-11-26)","https://www.taylormadegolf.com/Qi4D-Max-Fairway/DW-TC455.html?lang=en_US"),
   ("Callaway — Quantum Max Fairway Woods (price and lofts checked 2026-11-26)","https://www.callawaygolf.com/golf-clubs/woods/fwoods-2026-quantum-max.html"),
   ("Callaway — Quantum Max Fast Fairway Woods (price checked 2026-11-26)","https://www.callawaygolf.com/golf-clubs/woods/fwoods-2026-quantum-max-fast.html"),
